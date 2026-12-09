@@ -6,7 +6,7 @@ date: 2026-03-31 10:00:00 +0200
 category: judo
 tags: [teddy riner, judo, champion olympique, champion du monde, entrainement judo, techniques judo, poids lourds]
 author: "Dojo Digital"
-image: /assets/img/teddy-riner.jpg
+image: /assets/img/Judo/kimono%20judo.jpeg
 type: decouverte
 ---
 
